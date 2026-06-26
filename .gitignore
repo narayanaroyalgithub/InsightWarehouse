@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# Large source and processed data should be generated locally.
+data/raw/*.csv
+data/processed/*.csv
+*.log
