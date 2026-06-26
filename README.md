@@ -56,11 +56,19 @@ Expected files:
 - `olist_sellers_dataset.csv`
 - `product_category_name_translation.csv`
 
-Extract them from the downloaded archive:
+## Data Setup
+
+This project uses the Brazilian E-Commerce Public Dataset by Olist. Follow the steps below to set up the data for the pipeline.
+
+### 1. Download the Dataset
+Download the dataset archive directly from Kaggle:
+* **Dataset Link:** [Brazilian E-Commerce Public Dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce?resource=download)
+
+### 2. Extract and Prepare the Data
+You do not need to manually unzip the files. Run the preparation script provided in the repository, pointing it to your downloaded `.zip` archive:
 
 ```bash
 python scripts/prepare_data.py "/path/to/archive (1).zip"
-```
 
 If your machine uses `python3`, replace `python` with `python3`.
 
